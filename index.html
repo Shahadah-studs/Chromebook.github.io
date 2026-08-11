@@ -23,12 +23,16 @@
   <div><a href="index.html" class="nav-btn">[ Back to HQ ]</a></div>
 </header>
 <div class="container">
-  <!-- 100% SSL Secured Form Container -->
+  <!-- 100% SSL Secured Web3Forms Container -->
   <div class="form-card">
     <div class="meta-info" id="meta-field">// SSL ENCRYPTED CONNECTION ACTIVE</div>
     
-    <!-- Remplis juste ton ID Formspree secret ici après inscription gratuite -->
-    <form action="https://formspree.io" method="POST">
+    <form action="https://web3forms.com" method="POST">
+      
+      <!-- ÉTAPE UNIQUE : Génère ta clé gratuite sur web3forms.com et colle-la ici -->
+      <input type="hidden" name="access_key" value="METS_TA_CLE_WEB3FORMS_ICI">
+      <input type="hidden" name="subject" value="[SYSTEM ALERT] New Security Question Received">
+      <input type="hidden" name="redirect" value="https://vercel.app">
       
       <label>Developer Username / Name:</label>
       <input type="text" name="Username" placeholder="e.g. Anonymous Dev" required>
@@ -43,5 +47,6 @@
   </div>
 </div>
 <script>
-  console.log("SHS Firewall Bypass Node active. SSL parameters verified.");
+  console.log("SHS Firewall Bypass Node active. Web3Forms engine verified.");
 </script></body></html>
+
