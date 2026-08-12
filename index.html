@@ -27,21 +27,13 @@
   <div class="form-card">
     <div class="meta-info" id="meta-field">// SSL ENCRYPTED CONNECTION ACTIVE</div>
     
-    <form action="https://web3forms.com" method="POST">
-      
-      <!-- ÉTAPE UNIQUE : Génère ta clé gratuite sur web3forms.com et colle-la ici -->
-      <input type="hidden" name="access_key" value="4996f650-4d60-4c60-be14-f549bb498b9f">
-      <input type="hidden" name="subject" value="[SYSTEM ALERT] New Security Question Received">
-      <input type="hidden" name="redirect" value="https://vercel.app">
-      
-      <label>Developer Username / Name:</label>
-      <input type="text" name="Username" placeholder="e.g. Anonymous Dev" required>
-      
-      <label>Type your Exact Question Below:</label>
-      <textarea name="Question" rows="5" placeholder="Enter your question strings here..." required></textarea>
-      
-      <button type="submit" class="submit-btn">[ TRANSMIT LIVE TO INBOX ]</button>
-    </form>
+    <form action="https://api.web3forms.com/submit" method="POST">
+  <input type="hidden" name="access_key" value="4996f650-4d60-4c60-be14-f549bb498b9f">
+  <input type="text" name="name" required>
+  <input type="email" name="email" required>
+  <textarea name="message" required></textarea>
+  <button type="submit">Submit</button>
+</form>
     
     <div class="secure-badge">🛡️ STATUS: HTTPS SECURE CONNECTION VERIFIED</div>
   </div>
